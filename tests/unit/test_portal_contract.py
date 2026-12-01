@@ -73,5 +73,10 @@ def test_english_portal_evidence_is_separate():
     assert english["no_ot_actuation"] is True
     assert english["remote_langsmith"] == "not_run"
     assert english["wsl2"] == "not_tested"
+    delivery = evidence["english_public_delivery"]
+    assert english["github_ci"] == delivery["ci"]["status"] == "passed"
+    assert english["github_pages"] == delivery["pages"]["status"] == "deployed"
+    assert delivery["reference_commit"].startswith("9881674")
+    assert delivery["reference_commit"][:7] in page
     assert str(english["tests_passed"]) in page
     assert english["date"] in page

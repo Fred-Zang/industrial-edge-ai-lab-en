@@ -76,10 +76,10 @@ Use `make serve` for the static portal at `http://127.0.0.1:8080/`; stop it with
 
 | Evidence | Native Linux | GitHub Ubuntu runner (English edition) | WSL 2 |
 |---|---|---|---|
-| EN02-F installation and software quality | Passed | Pending | Pending |
-| Agentic checks and benchmark | Passed | Pending | Pending |
-| MQTT and OPC UA delivery checks | Passed | Pending | Pending |
-| Final English release and coverage | Passed at EN05 | Pending | Pending |
+| Installation and software quality | Passed | Passed at initial English public commit | Pending |
+| Agentic checks and benchmark | Passed | Local benchmark and tests passed in CI; full dedicated recipe not run | Pending |
+| MQTT and OPC UA delivery checks | Passed | Passed at initial English public commit | Pending |
+| Final English release and coverage | Passed at EN05 and EN06-B | Full release recipe not run in CI | Pending |
 | Windows browser and Linux bind mounts | Not applicable | Not applicable | Pending |
 
 A successful Ubuntu CI job is not WSL 2 evidence. To qualify WSL 2, record the Windows/WSL versions, distribution, CPU architecture, Python and Docker versions and the exact Git commit, then repeat installation, all acceptance checks and manual browser access. Keep logs private and publish only reviewed aggregate results. A third-party or remote WSL 2 workstation can perform this qualification; native Linux development can continue independently.

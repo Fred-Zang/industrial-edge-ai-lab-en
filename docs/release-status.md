@@ -52,6 +52,20 @@ EN04 passed 135/135 Python tests (1.69 s), seven portal contract tests, Ruff lin
 
 All recorded release checks passed, including type checking, source security and Python dependency audit. The counts for R03/R04/R05 include aggregate checks not individually printed in the earlier console logs. The full license review is still pending. English GitHub CI, Pages deployment, remote LangSmith evaluation and actual WSL 2 qualification have not yet been demonstrated. These figures are local EN05 evidence, not measurements of a later published commit.
 
+## English public delivery — December 1, 2026
+
+The independent snapshot (`9881674`, 139 tracked files) matched the development tree `5485865274c0b44199b6bdc6d7b54a5be495bfc9`. A fresh installation passed 135 tests and 12/12 release checks, reproducing 66.00% combined coverage. A subsequent pre-push check confirmed the imported package and interpreter belonged to the public snapshot.
+
+| Remote check | Observed result on initial public commit `9881674` |
+|---|---|
+| [CI #1](https://github.com/Fred-Zang/industrial-edge-ai-lab-en/actions/runs/46637445872) | Passed; 2 min 15 s |
+| [Pages #2](https://github.com/Fred-Zang/industrial-edge-ai-lab-en/actions/runs/46637701079) | Passed after enablement and manual rerun; 26 s |
+| [Published portal](https://zang-iaconsulting.com/industrial-edge-ai-lab-en/) | Public HTML accessible |
+
+The initial Pages run failed; the successful rerun superseded it. GitHub reported non-blocking Node.js 20 deprecation warnings. CI validates integration; Pages deploys the static portal only. These are historical observations for the initial commit, not proof of subsequent workflow runs.
+
+The installed dependency license metadata was reviewed preliminarily. No obstacle to the planned source-only publication was identified; full legal review and binary/image redistribution review remain pending. No third-party environment or prebuilt image is distributed.
+
 ## Limits and industrialization
 
 Full third-party license review remains pending. GHCR, application CD, LLMs, GPU and computer vision are outside the validated scope. Anonymous MQTT and demonstration credentials are for local use only.

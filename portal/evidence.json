@@ -98,8 +98,8 @@
       "num_branches": 432
     },
     "remote_langsmith": "not_run",
-    "github_ci": "pending",
-    "github_pages": "pending",
+    "github_ci": "passed",
+    "github_pages": "deployed",
     "wsl2": "not_tested",
     "no_ot_actuation": true,
     "portal_contract_tests_passed": 7,
@@ -116,5 +116,32 @@
     "security_gate": "passed",
     "dependency_audit_gate": "passed",
     "bandit_findings_stage": "EN02-F"
+  },
+  "english_public_delivery": {
+    "reference_commit": "9881674f6879b9318c1fa4946bf0d01e503fe1c1",
+    "date": "2026-12-01",
+    "tracked_files": 139,
+    "tree": "5485865274c0b44199b6bdc6d7b54a5be495bfc9",
+    "fresh_install": {
+      "tests_passed": 135,
+      "release_checks_passed": 12,
+      "release_checks_total": 12,
+      "combined_coverage_percent": 66.00095102234903
+    },
+    "ci": {
+      "status": "passed",
+      "duration_seconds": 135,
+      "run_url": "https://github.com/Fred-Zang/industrial-edge-ai-lab-en/actions/runs/46637445872"
+    },
+    "pages": {
+      "initial_status": "failed",
+      "status": "deployed",
+      "duration_seconds": 26,
+      "run_url": "https://github.com/Fred-Zang/industrial-edge-ai-lab-en/actions/runs/46637701079",
+      "url": "https://zang-iaconsulting.com/industrial-edge-ai-lab-en/",
+      "public_html_accessible": true
+    },
+    "license_review": "preliminary_metadata_review_only",
+    "scope": "Initial English public commit only; subsequent revisions require their own validation."
   }
 }

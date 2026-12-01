@@ -22,4 +22,4 @@ The six `portal/diagrams/*.mmd` files are the sources. The SVGs retain the histo
 
 `.github/workflows/pages.yml` validates and publishes only `portal/`. After creating and reviewing the new public repository, choose **Settings > Pages > Source: GitHub Actions**, then trigger the workflow manually or by a matching push to `main`. The successful deployment supplies the URL. No remote Python server is needed.
 
-A future portfolio integration can host the same static folder under a subdirectory or link to GitHub Pages. Assets use relative paths. Outside standard GitHub Pages, code paths remain visible without automatic links. No account, secret, domain or remote deployment is configured by this change.
+A future portfolio integration can host the same static folder under a subdirectory or link to GitHub Pages. Assets use relative paths. Outside standard GitHub Pages, code paths remain visible without automatic links. The initial English Pages deployment passed on commit `9881674`; the [public portal](https://zang-iaconsulting.com/industrial-edge-ai-lab-en/) uses the existing account domain. No DNS or custom-domain changes were needed for this publication.
