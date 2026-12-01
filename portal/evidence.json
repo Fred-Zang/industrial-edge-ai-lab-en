@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-26",
+  "unit_tests": 118,
+  "checks_passed": 22,
+  "checks_total": 22,
+  "e2e_passed": 2,
+  "benchmark": {
+    "before": 4,
+    "after": 5,
+    "total": 5,
+    "engine": "LangGraph",
+    "dataset": "5 synthetic scenarios",
+    "remote_langsmith": "not_run"
+  },
+  "coverage": {
+    "percent": 66,
+    "stage": "R03",
+    "rounded": true
+  },
+  "scenarios": {
+    "mqtt": {
+      "events": 9,
+      "machines": 3,
+      "fleet_nodes": 3,
+      "dashboard": "ok",
+      "actions_enabled": false,
+      "model_version": "ml-v0.5.0"
+    },
+    "opcua": {
+      "events": 6,
+      "machines": 3,
+      "fleet_nodes": 3,
+      "dashboard": "ok",
+      "actions_enabled": false,
+      "model_version": "ml-v0.5.0"
+    }
+  },
+  "final_recipe": {
+    "stage": "R06",
+    "date": "2026-11-26",
+    "tests_passed": 129,
+    "checks_passed": 12,
+    "checks_total": 12,
+    "coverage_percent_rounded": 66,
+    "mypy_files": 44,
+    "mypy_errors": 0,
+    "bandit_medium_high": 0,
+    "bandit_low": 1,
+    "pip_audit": "no_known_vulnerabilities_reported",
+    "github_ci": "passed",
+    "github_pages": "deployed",
+    "license_review": "pending"
+  },
+  "public_delivery": {
+    "reference_commit": "04a8f73",
+    "date": "2026-11-26",
+    "ci": {
+      "status": "passed",
+      "duration_seconds": 135
+    },
+    "pages": {
+      "initial_status": "failed",
+      "manual_run_status": "passed",
+      "duration_seconds": 30,
+      "public_browser_review": "passed_by_author",
+      "url": "https://fred-zang.github.io/laboratoire-experimental-Schneider-Electric/"
+    },
+    "scope": "initial public commit; subsequent revisions require their own validation"
+  },
+  "historical_scope": "French reference, November 26, 2026; not English edition validation.",
+  "english_validation": {
+    "date": "2026-12-01",
+    "software_stage": "EN05",
+    "tests_passed": 135,
+    "ruff": "passed",
+    "mypy_files": 44,
+    "mypy_errors": 0,
+    "benchmark_passed": 5,
+    "benchmark_total": 5,
+    "integration_stage": "EN05",
+    "delivery_checks_passed": 22,
+    "delivery_checks_total": 22,
+    "e2e_passed": 2,
+    "agentic_checks_passed": 7,
+    "agentic_checks_total": 7,
+    "bandit_medium_high": 0,
+    "bandit_low": 1,
+    "pip_audit": "no_known_vulnerabilities_reported_in_audited_packages",
+    "local_package_audited": false,
+    "coverage": {
+      "stage": "EN05",
+      "combined_percent": 66.00095102234903,
+      "statement_percent": 67.80371035308198,
+      "branch_percent": 59.02777777777778,
+      "covered_lines": 1133,
+      "num_statements": 1671,
+      "covered_branches": 255,
+      "num_branches": 432
+    },
+    "remote_langsmith": "not_run",
+    "github_ci": "pending",
+    "github_pages": "pending",
+    "wsl2": "not_tested",
+    "no_ot_actuation": true,
+    "portal_contract_tests_passed": 7,
+    "portal_manual_review": "passed_by_author",
+    "portal_checks_passed": 5,
+    "portal_checks_total": 5,
+    "release_checks_passed": 12,
+    "release_checks_total": 12,
+    "privacy": {
+      "forbidden_paths": 0,
+      "signature_hits": 0
+    },
+    "license_review": "pending",
+    "security_gate": "passed",
+    "dependency_audit_gate": "passed",
+    "bandit_findings_stage": "EN02-F"
+  }
+}

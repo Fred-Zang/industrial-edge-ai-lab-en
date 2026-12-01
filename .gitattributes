@@ -1,0 +1,10 @@
+# Normalize text files to LF for Linux and WSL 2.
+* text=auto eol=lf
+
+# Preserve binary assets without line-ending conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.pdf binary
+*.zip binary
